@@ -217,6 +217,8 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
 
         jLabel23.setText("Jumlah");
 
+        spnJumlah.setModel(new javax.swing.SpinnerNumberModel(1, 1, null, 1));
+
         btnTambahPesanan.setBackground(new java.awt.Color(255, 204, 0));
         btnTambahPesanan.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnTambahPesanan.setText("Tambah ke Pesanan");
