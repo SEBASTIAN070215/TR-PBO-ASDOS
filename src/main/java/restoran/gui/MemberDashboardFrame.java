@@ -33,8 +33,58 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
         btnLogout = new javax.swing.JButton();
         tabMember = new javax.swing.JTabbedPane();
         pnlReservasi = new javax.swing.JPanel();
+        jLabel17 = new javax.swing.JLabel();
+        jLabel18 = new javax.swing.JLabel();
+        jLabel19 = new javax.swing.JLabel();
+        txtTanggal = new javax.swing.JTextField();
+        cmbSesi = new javax.swing.JComboBox<>();
+        jLabel20 = new javax.swing.JLabel();
+        cmbMeja = new javax.swing.JComboBox<>();
+        lblInfoMeja = new javax.swing.JLabel();
+        jLabel21 = new javax.swing.JLabel();
+        subtotal = new javax.swing.JLabel();
+        baiya = new javax.swing.JLabel();
+        ServicePajak = new javax.swing.JLabel();
+        total = new javax.swing.JLabel();
+        lblTotal = new javax.swing.JLabel();
+        lblServicePajak = new javax.swing.JLabel();
+        lblBiayaReservasi = new javax.swing.JLabel();
+        lblSubtotalMenu = new javax.swing.JLabel();
+        btnBuatReservasi = new javax.swing.JButton();
+        jLabel22 = new javax.swing.JLabel();
+        jScrollPane4 = new javax.swing.JScrollPane();
+        tblMenuPilihan = new javax.swing.JTable();
+        jLabel23 = new javax.swing.JLabel();
+        spnJumlah = new javax.swing.JSpinner();
+        btnTambahPesanan = new javax.swing.JButton();
+        jLabel24 = new javax.swing.JLabel();
+        jScrollPane5 = new javax.swing.JScrollPane();
+        tblPesanan = new javax.swing.JTable();
+        btnHapusPesanan = new javax.swing.JButton();
         pnlPesanan = new javax.swing.JPanel();
+        jLabel9 = new javax.swing.JLabel();
+        jScrollPane1 = new javax.swing.JScrollPane();
+        tblReservasiAktif = new javax.swing.JTable();
+        btnRefresh = new javax.swing.JButton();
+        jLabel10 = new javax.swing.JLabel();
+        jScrollPane2 = new javax.swing.JScrollPane();
+        tblDetailPesanan = new javax.swing.JTable();
+        jLabel11 = new javax.swing.JLabel();
+        jLabel12 = new javax.swing.JLabel();
+        lblTotalTagihan = new javax.swing.JLabel();
+        jLabel13 = new javax.swing.JLabel();
+        cmbMetodeBayar = new javax.swing.JComboBox<>();
+        btnBayar = new javax.swing.JButton();
+        btnBatalkan = new javax.swing.JButton();
         pnlRiwayat = new javax.swing.JPanel();
+        jLabel14 = new javax.swing.JLabel();
+        jScrollPane3 = new javax.swing.JScrollPane();
+        tblRiwayat = new javax.swing.JTable();
+        btnLihatStruk = new javax.swing.JButton();
+        jLabel15 = new javax.swing.JLabel();
+        lblJumlahTransaksi = new javax.swing.JLabel();
+        jLabel16 = new javax.swing.JLabel();
+        tblTotalBelanja = new javax.swing.JLabel();
         pnlProfil = new javax.swing.JPanel();
         lblProfil = new javax.swing.JLabel();
         nama = new javax.swing.JLabel();
@@ -104,41 +154,402 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
                 .addContainerGap(18, Short.MAX_VALUE))
         );
 
+        jLabel17.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        jLabel17.setText("1. Jadwal & Meja");
+
+        jLabel18.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        jLabel18.setText("Tanggal (yyyy-MM-dd)");
+
+        jLabel19.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        jLabel19.setText("Sesi Waktu");
+
+        cmbSesi.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Siang (11:00 - 14:00)", "Malam (18:00 - 21:00)", " " }));
+
+        jLabel20.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        jLabel20.setText("Meja");
+
+        cmbMeja.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Meja 2 - INDOOR", "Meja 5 - INDOOR" }));
+
+        lblInfoMeja.setText("Kapasitas - orang");
+
+        jLabel21.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        jLabel21.setText("3. Ringkasan");
+
+        subtotal.setText("Subtotal Menu");
+
+        baiya.setText("Biaya Reservasi");
+
+        ServicePajak.setText("Service & Pajak");
+
+        total.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        total.setText("Total");
+
+        lblTotal.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        lblTotal.setText("Rp 0");
+
+        lblServicePajak.setText("Rp 0");
+
+        lblBiayaReservasi.setText("Rp 0");
+
+        lblSubtotalMenu.setText("Rp 0");
+
+        btnBuatReservasi.setBackground(new java.awt.Color(255, 204, 0));
+        btnBuatReservasi.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        btnBuatReservasi.setText("Buat Reservasi");
+        btnBuatReservasi.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnBuatReservasiActionPerformed(evt);
+            }
+        });
+
+        jLabel22.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        jLabel22.setText("2. Pilih Menu");
+
+        tblMenuPilihan.setModel(new javax.swing.table.DefaultTableModel(
+            new Object [][] {
+
+            },
+            new String [] {
+                "Nama Menu", "Jenis", "Harga", "Stok"
+            }
+        ));
+        jScrollPane4.setViewportView(tblMenuPilihan);
+
+        jLabel23.setText("Jumlah");
+
+        btnTambahPesanan.setBackground(new java.awt.Color(255, 204, 0));
+        btnTambahPesanan.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        btnTambahPesanan.setText("Tambah ke Pesanan");
+
+        jLabel24.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        jLabel24.setText("4. Pesanan Kamu");
+
+        tblPesanan.setModel(new javax.swing.table.DefaultTableModel(
+            new Object [][] {
+
+            },
+            new String [] {
+                "Menu", "Jumlah", "Subtotal"
+            }
+        ));
+        jScrollPane5.setViewportView(tblPesanan);
+
+        btnHapusPesanan.setBackground(new java.awt.Color(255, 51, 51));
+        btnHapusPesanan.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        btnHapusPesanan.setText("Hapus Item");
+        btnHapusPesanan.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnHapusPesananActionPerformed(evt);
+            }
+        });
+
         javax.swing.GroupLayout pnlReservasiLayout = new javax.swing.GroupLayout(pnlReservasi);
         pnlReservasi.setLayout(pnlReservasiLayout);
         pnlReservasiLayout.setHorizontalGroup(
             pnlReservasiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 705, Short.MAX_VALUE)
+            .addGroup(pnlReservasiLayout.createSequentialGroup()
+                .addGroup(pnlReservasiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(jLabel17)
+                    .addGroup(pnlReservasiLayout.createSequentialGroup()
+                        .addContainerGap()
+                        .addGroup(pnlReservasiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(lblInfoMeja, javax.swing.GroupLayout.PREFERRED_SIZE, 103, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addGroup(pnlReservasiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                                .addComponent(jLabel18)
+                                .addComponent(jLabel19)
+                                .addComponent(jLabel20)
+                                .addComponent(txtTanggal)
+                                .addComponent(cmbSesi, 0, 0, Short.MAX_VALUE)
+                                .addComponent(cmbMeja, 0, 142, Short.MAX_VALUE))
+                            .addComponent(jLabel21)
+                            .addGroup(pnlReservasiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
+                                .addGroup(javax.swing.GroupLayout.Alignment.LEADING, pnlReservasiLayout.createSequentialGroup()
+                                    .addComponent(total, javax.swing.GroupLayout.PREFERRED_SIZE, 43, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                    .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                    .addComponent(lblTotal, javax.swing.GroupLayout.PREFERRED_SIZE, 43, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addGroup(javax.swing.GroupLayout.Alignment.LEADING, pnlReservasiLayout.createSequentialGroup()
+                                    .addComponent(subtotal)
+                                    .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                    .addComponent(lblSubtotalMenu, javax.swing.GroupLayout.PREFERRED_SIZE, 43, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addGroup(javax.swing.GroupLayout.Alignment.LEADING, pnlReservasiLayout.createSequentialGroup()
+                                    .addComponent(baiya, javax.swing.GroupLayout.PREFERRED_SIZE, 86, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                    .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 55, Short.MAX_VALUE)
+                                    .addComponent(lblBiayaReservasi, javax.swing.GroupLayout.PREFERRED_SIZE, 43, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addGroup(javax.swing.GroupLayout.Alignment.LEADING, pnlReservasiLayout.createSequentialGroup()
+                                    .addComponent(ServicePajak)
+                                    .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                    .addComponent(lblServicePajak, javax.swing.GroupLayout.PREFERRED_SIZE, 43, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                            .addComponent(btnBuatReservasi))))
+                .addGap(53, 53, 53)
+                .addGroup(pnlReservasiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(jLabel22)
+                    .addComponent(jScrollPane4, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addGroup(pnlReservasiLayout.createSequentialGroup()
+                        .addComponent(jLabel23, javax.swing.GroupLayout.PREFERRED_SIZE, 47, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(spnJumlah, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(18, 18, 18)
+                        .addComponent(btnTambahPesanan, javax.swing.GroupLayout.PREFERRED_SIZE, 177, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(jLabel24)
+                    .addComponent(jScrollPane5, javax.swing.GroupLayout.PREFERRED_SIZE, 436, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnHapusPesanan, javax.swing.GroupLayout.PREFERRED_SIZE, 113, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addContainerGap(10, Short.MAX_VALUE))
         );
         pnlReservasiLayout.setVerticalGroup(
             pnlReservasiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 448, Short.MAX_VALUE)
+            .addGroup(pnlReservasiLayout.createSequentialGroup()
+                .addGap(18, 18, 18)
+                .addGroup(pnlReservasiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(pnlReservasiLayout.createSequentialGroup()
+                        .addComponent(jLabel17)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addComponent(jLabel18)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(txtTanggal, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(7, 7, 7)
+                        .addComponent(jLabel19)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(cmbSesi, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(12, 12, 12)
+                        .addComponent(jLabel20)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(cmbMeja, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addComponent(lblInfoMeja))
+                    .addGroup(pnlReservasiLayout.createSequentialGroup()
+                        .addGap(0, 0, Short.MAX_VALUE)
+                        .addComponent(jLabel22)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(jScrollPane4, javax.swing.GroupLayout.PREFERRED_SIZE, 141, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(18, 18, 18)
+                        .addGroup(pnlReservasiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(jLabel23)
+                            .addComponent(spnJumlah, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(btnTambahPesanan, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addGap(2, 2, 2)))
+                .addGap(18, 18, 18)
+                .addGroup(pnlReservasiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel24)
+                    .addComponent(jLabel21))
+                .addGroup(pnlReservasiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(pnlReservasiLayout.createSequentialGroup()
+                        .addGap(26, 26, 26)
+                        .addComponent(jScrollPane5, javax.swing.GroupLayout.PREFERRED_SIZE, 143, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(btnHapusPesanan, javax.swing.GroupLayout.PREFERRED_SIZE, 39, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(pnlReservasiLayout.createSequentialGroup()
+                        .addGap(18, 18, 18)
+                        .addGroup(pnlReservasiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(subtotal)
+                            .addComponent(lblSubtotalMenu))
+                        .addGap(18, 18, 18)
+                        .addGroup(pnlReservasiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(lblBiayaReservasi)
+                            .addComponent(baiya))
+                        .addGap(18, 18, 18)
+                        .addGroup(pnlReservasiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(ServicePajak)
+                            .addComponent(lblServicePajak))
+                        .addGap(18, 18, 18)
+                        .addGroup(pnlReservasiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(total)
+                            .addComponent(lblTotal))
+                        .addGap(18, 18, 18)
+                        .addComponent(btnBuatReservasi, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addGap(291, 291, 291))
         );
 
         tabMember.addTab("Buat Reservasi", pnlReservasi);
+
+        jLabel9.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        jLabel9.setText("Reservasi Aktif");
+
+        tblReservasiAktif.setModel(new javax.swing.table.DefaultTableModel(
+            new Object [][] {
+
+            },
+            new String [] {
+                "Kode", "Tanggal", "Sesi", "Meja", "Total", "Status"
+            }
+        ));
+        jScrollPane1.setViewportView(tblReservasiAktif);
+
+        btnRefresh.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        btnRefresh.setForeground(new java.awt.Color(204, 102, 0));
+        btnRefresh.setText("Muat Ulang");
+        btnRefresh.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnRefreshActionPerformed(evt);
+            }
+        });
+
+        jLabel10.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        jLabel10.setText("Detail Pesanan");
+
+        tblDetailPesanan.setModel(new javax.swing.table.DefaultTableModel(
+            new Object [][] {
+
+            },
+            new String [] {
+                "Menu", "Jumlah", "Subtotal"
+            }
+        ));
+        jScrollPane2.setViewportView(tblDetailPesanan);
+
+        jLabel11.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        jLabel11.setText("Pembayaran");
+
+        jLabel12.setText("Total Tagihan");
+
+        lblTotalTagihan.setText("Rp 0");
+
+        jLabel13.setText("Metode Pembayaran");
+
+        cmbMetodeBayar.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Transfer Bank", "E-Wallet", "Tunai", " " }));
+
+        btnBayar.setBackground(new java.awt.Color(153, 255, 153));
+        btnBayar.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        btnBayar.setText("Bayar");
+
+        btnBatalkan.setBackground(new java.awt.Color(255, 102, 102));
+        btnBatalkan.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        btnBatalkan.setText("Batal");
 
         javax.swing.GroupLayout pnlPesananLayout = new javax.swing.GroupLayout(pnlPesanan);
         pnlPesanan.setLayout(pnlPesananLayout);
         pnlPesananLayout.setHorizontalGroup(
             pnlPesananLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 705, Short.MAX_VALUE)
+            .addGroup(pnlPesananLayout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(pnlPesananLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(pnlPesananLayout.createSequentialGroup()
+                        .addGroup(pnlPesananLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(jScrollPane1)
+                            .addGroup(pnlPesananLayout.createSequentialGroup()
+                                .addGroup(pnlPesananLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                                    .addComponent(jLabel9, javax.swing.GroupLayout.PREFERRED_SIZE, 153, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                    .addComponent(btnRefresh, javax.swing.GroupLayout.PREFERRED_SIZE, 105, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                    .addComponent(jScrollPane2, javax.swing.GroupLayout.PREFERRED_SIZE, 367, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addGap(35, 35, 35)
+                                .addGroup(pnlPesananLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                                    .addGroup(pnlPesananLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                                        .addGroup(pnlPesananLayout.createSequentialGroup()
+                                            .addComponent(jLabel12)
+                                            .addGap(77, 77, 77)
+                                            .addComponent(lblTotalTagihan, javax.swing.GroupLayout.PREFERRED_SIZE, 43, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                        .addComponent(jLabel13)
+                                        .addComponent(cmbMetodeBayar, 0, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                                    .addGroup(pnlPesananLayout.createSequentialGroup()
+                                        .addComponent(btnBayar, javax.swing.GroupLayout.PREFERRED_SIZE, 88, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                                        .addComponent(btnBatalkan, javax.swing.GroupLayout.PREFERRED_SIZE, 88, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                                .addGap(0, 98, Short.MAX_VALUE)))
+                        .addContainerGap())
+                    .addGroup(pnlPesananLayout.createSequentialGroup()
+                        .addComponent(jLabel10)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addComponent(jLabel11, javax.swing.GroupLayout.PREFERRED_SIZE, 116, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(181, 181, 181))))
         );
         pnlPesananLayout.setVerticalGroup(
             pnlPesananLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 448, Short.MAX_VALUE)
+            .addGroup(pnlPesananLayout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(jLabel9)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 120, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(btnRefresh, javax.swing.GroupLayout.PREFERRED_SIZE, 37, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(18, 18, 18)
+                .addGroup(pnlPesananLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel10)
+                    .addComponent(jLabel11))
+                .addGroup(pnlPesananLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(pnlPesananLayout.createSequentialGroup()
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addComponent(jScrollPane2, javax.swing.GroupLayout.PREFERRED_SIZE, 159, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(pnlPesananLayout.createSequentialGroup()
+                        .addGap(20, 20, 20)
+                        .addGroup(pnlPesananLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(jLabel12)
+                            .addComponent(lblTotalTagihan))
+                        .addGap(18, 18, 18)
+                        .addComponent(jLabel13)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(cmbMetodeBayar, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(18, 18, 18)
+                        .addGroup(pnlPesananLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(btnBayar, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(btnBatalkan, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE))))
+                .addContainerGap(372, Short.MAX_VALUE))
         );
 
         tabMember.addTab("Pesanan Saya", pnlPesanan);
+
+        jLabel14.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        jLabel14.setText("Riwayat Transaksi");
+
+        tblRiwayat.setModel(new javax.swing.table.DefaultTableModel(
+            new Object [][] {
+
+            },
+            new String [] {
+                "No Transaksi", "Tanggal", "Metode", "Total", "Status"
+            }
+        ));
+        jScrollPane3.setViewportView(tblRiwayat);
+
+        btnLihatStruk.setBackground(new java.awt.Color(255, 153, 51));
+        btnLihatStruk.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        btnLihatStruk.setText("Lihat Struk");
+
+        jLabel15.setText("Jumlah Transaksi:");
+
+        lblJumlahTransaksi.setText("-");
+
+        jLabel16.setText("Total Belanja (Selesai):");
+
+        tblTotalBelanja.setText("-");
 
         javax.swing.GroupLayout pnlRiwayatLayout = new javax.swing.GroupLayout(pnlRiwayat);
         pnlRiwayat.setLayout(pnlRiwayatLayout);
         pnlRiwayatLayout.setHorizontalGroup(
             pnlRiwayatLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 705, Short.MAX_VALUE)
+            .addGroup(pnlRiwayatLayout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(jLabel14, javax.swing.GroupLayout.PREFERRED_SIZE, 153, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+            .addGroup(pnlRiwayatLayout.createSequentialGroup()
+                .addComponent(jScrollPane3)
+                .addContainerGap())
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlRiwayatLayout.createSequentialGroup()
+                .addGap(15, 15, 15)
+                .addComponent(jLabel15, javax.swing.GroupLayout.PREFERRED_SIZE, 108, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(lblJumlahTransaksi, javax.swing.GroupLayout.PREFERRED_SIZE, 43, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(95, 95, 95)
+                .addComponent(jLabel16)
+                .addGap(18, 18, 18)
+                .addComponent(tblTotalBelanja, javax.swing.GroupLayout.PREFERRED_SIZE, 43, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 137, Short.MAX_VALUE)
+                .addComponent(btnLihatStruk)
+                .addGap(16, 16, 16))
         );
         pnlRiwayatLayout.setVerticalGroup(
             pnlRiwayatLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 448, Short.MAX_VALUE)
+            .addGroup(pnlRiwayatLayout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(jLabel14)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addComponent(jScrollPane3, javax.swing.GroupLayout.PREFERRED_SIZE, 303, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(18, 18, 18)
+                .addGroup(pnlRiwayatLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(btnLihatStruk, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jLabel15)
+                    .addComponent(lblJumlahTransaksi)
+                    .addComponent(jLabel16)
+                    .addComponent(tblTotalBelanja))
+                .addContainerGap(382, Short.MAX_VALUE))
         );
 
         tabMember.addTab("Riwayat Transaksi", pnlRiwayat);
@@ -171,6 +582,7 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
         jLabel2.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         jLabel2.setText("Status Member");
 
+        jLabel3.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         jLabel3.setText("Bergabung Sejak");
 
         lblTglGabung.setText("-");
@@ -232,14 +644,15 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
                             .addGroup(pnlProfilLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
                                 .addComponent(jLabel2)
                                 .addComponent(jLabel1)
-                                .addComponent(jLabel3, javax.swing.GroupLayout.PREFERRED_SIZE, 97, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                .addComponent(jLabel5)
                                 .addComponent(jLabel6)
                                 .addComponent(jLabel7, javax.swing.GroupLayout.PREFERRED_SIZE, 92, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addComponent(jLabel8, javax.swing.GroupLayout.PREFERRED_SIZE, 131, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addComponent(txtPasswordBaru)
                                 .addComponent(txtKonfirmasi, javax.swing.GroupLayout.DEFAULT_SIZE, 211, Short.MAX_VALUE)
-                                .addComponent(txtPasswordLama)))))
+                                .addComponent(txtPasswordLama)
+                                .addGroup(pnlProfilLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
+                                    .addComponent(jLabel3, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                    .addComponent(jLabel5, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))))))
                 .addGap(62, 62, 62))
             .addGroup(pnlProfilLayout.createSequentialGroup()
                 .addContainerGap()
@@ -258,16 +671,15 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
                         .addComponent(jLabel1)))
                 .addGroup(pnlProfilLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlProfilLayout.createSequentialGroup()
-                        .addGroup(pnlProfilLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addGroup(pnlProfilLayout.createSequentialGroup()
-                                .addGap(18, 18, 18)
-                                .addComponent(nama))
-                            .addComponent(jLabel4))
+                        .addGap(18, 18, 18)
+                        .addComponent(nama)
                         .addGap(4, 4, 4)
                         .addComponent(txtNama, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                     .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlProfilLayout.createSequentialGroup()
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jLabel2)
+                        .addGroup(pnlProfilLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(jLabel2)
+                            .addComponent(jLabel4))
                         .addGap(18, 18, 18)
                         .addGroup(pnlProfilLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                             .addComponent(jLabel3)
@@ -306,7 +718,7 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
                 .addGroup(pnlProfilLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(btnSimpanProfil, javax.swing.GroupLayout.PREFERRED_SIZE, 38, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(btnUbahPassword, javax.swing.GroupLayout.PREFERRED_SIZE, 38, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addContainerGap(67, Short.MAX_VALUE))
+                .addContainerGap(405, Short.MAX_VALUE))
         );
 
         tabMember.addTab("Profil", pnlProfil);
@@ -325,7 +737,7 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
                 .addComponent(jLayeredPane1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(tabMember)
                 .addContainerGap())
         );
@@ -334,6 +746,18 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
+
+    private void btnRefreshActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnRefreshActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnRefreshActionPerformed
+
+    private void btnBuatReservasiActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnBuatReservasiActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnBuatReservasiActionPerformed
+
+    private void btnHapusPesananActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnHapusPesananActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnHapusPesananActionPerformed
 
     /**
      * @param args the command line arguments
@@ -371,32 +795,81 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JLabel ServicePajak;
     private javax.swing.JLabel allamat;
+    private javax.swing.JLabel baiya;
+    private javax.swing.JButton btnBatalkan;
+    private javax.swing.JButton btnBayar;
+    private javax.swing.JButton btnBuatReservasi;
+    private javax.swing.JButton btnHapusPesanan;
+    private javax.swing.JButton btnLihatStruk;
     private javax.swing.JButton btnLogout;
+    private javax.swing.JButton btnRefresh;
     private javax.swing.JButton btnSimpanProfil;
+    private javax.swing.JButton btnTambahPesanan;
     private javax.swing.JButton btnUbahPassword;
+    private javax.swing.JComboBox<String> cmbMeja;
+    private javax.swing.JComboBox<String> cmbMetodeBayar;
+    private javax.swing.JComboBox<String> cmbSesi;
     private javax.swing.JLabel email;
     private javax.swing.JLabel jLabel1;
+    private javax.swing.JLabel jLabel10;
+    private javax.swing.JLabel jLabel11;
+    private javax.swing.JLabel jLabel12;
+    private javax.swing.JLabel jLabel13;
+    private javax.swing.JLabel jLabel14;
+    private javax.swing.JLabel jLabel15;
+    private javax.swing.JLabel jLabel16;
+    private javax.swing.JLabel jLabel17;
+    private javax.swing.JLabel jLabel18;
+    private javax.swing.JLabel jLabel19;
     private javax.swing.JLabel jLabel2;
+    private javax.swing.JLabel jLabel20;
+    private javax.swing.JLabel jLabel21;
+    private javax.swing.JLabel jLabel22;
+    private javax.swing.JLabel jLabel23;
+    private javax.swing.JLabel jLabel24;
     private javax.swing.JLabel jLabel3;
     private javax.swing.JLabel jLabel4;
     private javax.swing.JLabel jLabel5;
     private javax.swing.JLabel jLabel6;
     private javax.swing.JLabel jLabel7;
     private javax.swing.JLabel jLabel8;
+    private javax.swing.JLabel jLabel9;
     private javax.swing.JLayeredPane jLayeredPane1;
+    private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JScrollPane jScrollPane2;
+    private javax.swing.JScrollPane jScrollPane3;
+    private javax.swing.JScrollPane jScrollPane4;
+    private javax.swing.JScrollPane jScrollPane5;
     private javax.swing.JTabbedPane jTabbedPane1;
+    private javax.swing.JLabel lblBiayaReservasi;
+    private javax.swing.JLabel lblInfoMeja;
     private javax.swing.JLabel lblJudul;
+    private javax.swing.JLabel lblJumlahTransaksi;
     private javax.swing.JLabel lblNamaMember;
     private javax.swing.JLabel lblProfil;
+    private javax.swing.JLabel lblServicePajak;
+    private javax.swing.JLabel lblSubtotalMenu;
     private javax.swing.JLabel lblTglGabung;
+    private javax.swing.JLabel lblTotal;
+    private javax.swing.JLabel lblTotalTagihan;
     private javax.swing.JLabel nama;
     private javax.swing.JLabel nohp;
     private javax.swing.JPanel pnlPesanan;
     private javax.swing.JPanel pnlProfil;
     private javax.swing.JPanel pnlReservasi;
     private javax.swing.JPanel pnlRiwayat;
+    private javax.swing.JSpinner spnJumlah;
+    private javax.swing.JLabel subtotal;
     private javax.swing.JTabbedPane tabMember;
+    private javax.swing.JTable tblDetailPesanan;
+    private javax.swing.JTable tblMenuPilihan;
+    private javax.swing.JTable tblPesanan;
+    private javax.swing.JTable tblReservasiAktif;
+    private javax.swing.JTable tblRiwayat;
+    private javax.swing.JLabel tblTotalBelanja;
+    private javax.swing.JLabel total;
     private javax.swing.JTextField txtAlamat;
     private javax.swing.JTextField txtEmail;
     private javax.swing.JPasswordField txtKonfirmasi;
@@ -404,6 +877,7 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
     private javax.swing.JTextField txtNoHp;
     private javax.swing.JPasswordField txtPasswordBaru;
     private javax.swing.JPasswordField txtPasswordLama;
+    private javax.swing.JTextField txtTanggal;
     private javax.swing.JTextField txtUsername;
     private javax.swing.JLabel user;
     // End of variables declaration//GEN-END:variables
