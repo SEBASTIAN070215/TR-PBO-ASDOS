@@ -27,12 +27,12 @@ public class LoginFrame extends javax.swing.JFrame {
     private void initComponents() {
 
         judul = new javax.swing.JLabel();
-        jLabel1 = new javax.swing.JLabel();
+        pnlLogin = new javax.swing.JLabel();
         lblJudulLogin = new javax.swing.JLabel();
-        txtUsername = new javax.swing.JLabel();
-        fieldUsername = new javax.swing.JTextField();
-        pwdPassword = new javax.swing.JLabel();
-        fieldPassword = new javax.swing.JPasswordField();
+        Username = new javax.swing.JLabel();
+        txtUsername = new javax.swing.JTextField();
+        Password = new javax.swing.JLabel();
+        pwdPassword = new javax.swing.JPasswordField();
         chkTampilkanPassword = new javax.swing.JCheckBox();
         btnLogin = new javax.swing.JButton();
 
@@ -41,21 +41,21 @@ public class LoginFrame extends javax.swing.JFrame {
         judul.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
         judul.setText("Reservasi Restoran");
 
-        jLabel1.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
-        jLabel1.setText("Pesan meja dan pilih menu favoritmu!");
+        pnlLogin.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        pnlLogin.setText("Pesan meja dan pilih menu favoritmu!");
 
         lblJudulLogin.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
         lblJudulLogin.setText("Masuk");
 
-        txtUsername.setText("Username");
+        Username.setText("Username");
 
-        fieldUsername.addActionListener(new java.awt.event.ActionListener() {
+        txtUsername.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                fieldUsernameActionPerformed(evt);
+                txtUsernameActionPerformed(evt);
             }
         });
 
-        pwdPassword.setText("Password");
+        Password.setText("Password");
 
         chkTampilkanPassword.setText("Tampilkan Password");
         chkTampilkanPassword.addActionListener(new java.awt.event.ActionListener() {
@@ -86,16 +86,16 @@ public class LoginFrame extends javax.swing.JFrame {
                         .addComponent(judul))
                     .addGroup(layout.createSequentialGroup()
                         .addGap(238, 238, 238)
-                        .addComponent(jLabel1))
+                        .addComponent(pnlLogin))
                     .addGroup(layout.createSequentialGroup()
                         .addGap(201, 201, 201)
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(txtUsername, javax.swing.GroupLayout.PREFERRED_SIZE, 69, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(pwdPassword))
+                            .addComponent(Username, javax.swing.GroupLayout.PREFERRED_SIZE, 69, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(Password))
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(fieldPassword, javax.swing.GroupLayout.PREFERRED_SIZE, 162, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(fieldUsername, javax.swing.GroupLayout.PREFERRED_SIZE, 162, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(pwdPassword, javax.swing.GroupLayout.PREFERRED_SIZE, 162, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(txtUsername, javax.swing.GroupLayout.PREFERRED_SIZE, 162, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addComponent(chkTampilkanPassword)
                             .addComponent(btnLogin, javax.swing.GroupLayout.PREFERRED_SIZE, 125, javax.swing.GroupLayout.PREFERRED_SIZE))))
                 .addContainerGap(242, Short.MAX_VALUE))
@@ -106,17 +106,17 @@ public class LoginFrame extends javax.swing.JFrame {
                 .addGap(25, 25, 25)
                 .addComponent(judul, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jLabel1)
+                .addComponent(pnlLogin)
                 .addGap(18, 18, 18)
                 .addComponent(lblJudulLogin)
                 .addGap(7, 7, 7)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(txtUsername)
-                    .addComponent(fieldUsername, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(Username)
+                    .addComponent(txtUsername, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(pwdPassword)
-                    .addComponent(fieldPassword, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(Password)
+                    .addComponent(pwdPassword, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addComponent(chkTampilkanPassword)
                 .addGap(35, 35, 35)
@@ -127,9 +127,9 @@ public class LoginFrame extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void fieldUsernameActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_fieldUsernameActionPerformed
+    private void txtUsernameActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtUsernameActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_fieldUsernameActionPerformed
+    }//GEN-LAST:event_txtUsernameActionPerformed
 
     private void chkTampilkanPasswordActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_chkTampilkanPasswordActionPerformed
         // TODO add your handling code here:
@@ -175,14 +175,14 @@ public class LoginFrame extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JLabel Password;
+    private javax.swing.JLabel Username;
     private javax.swing.JButton btnLogin;
     private javax.swing.JCheckBox chkTampilkanPassword;
-    private javax.swing.JPasswordField fieldPassword;
-    private javax.swing.JTextField fieldUsername;
-    private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel judul;
     private javax.swing.JLabel lblJudulLogin;
-    private javax.swing.JLabel pwdPassword;
-    private javax.swing.JLabel txtUsername;
+    private javax.swing.JLabel pnlLogin;
+    private javax.swing.JPasswordField pwdPassword;
+    private javax.swing.JTextField txtUsername;
     // End of variables declaration//GEN-END:variables
 }

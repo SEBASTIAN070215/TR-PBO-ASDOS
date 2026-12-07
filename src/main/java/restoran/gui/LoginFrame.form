@@ -36,18 +36,18 @@
                   </Group>
                   <Group type="102" alignment="0" attributes="0">
                       <EmptySpace min="-2" pref="238" max="-2" attributes="0"/>
-                      <Component id="jLabel1" min="-2" max="-2" attributes="0"/>
+                      <Component id="pnlLogin" min="-2" max="-2" attributes="0"/>
                   </Group>
                   <Group type="102" alignment="0" attributes="0">
                       <EmptySpace min="-2" pref="201" max="-2" attributes="0"/>
                       <Group type="103" groupAlignment="0" attributes="0">
-                          <Component id="txtUsername" alignment="0" min="-2" pref="69" max="-2" attributes="0"/>
-                          <Component id="pwdPassword" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="Username" alignment="0" min="-2" pref="69" max="-2" attributes="0"/>
+                          <Component id="Password" alignment="0" min="-2" max="-2" attributes="0"/>
                       </Group>
                       <EmptySpace max="-2" attributes="0"/>
                       <Group type="103" groupAlignment="0" attributes="0">
-                          <Component id="fieldPassword" min="-2" pref="162" max="-2" attributes="0"/>
-                          <Component id="fieldUsername" min="-2" pref="162" max="-2" attributes="0"/>
+                          <Component id="pwdPassword" min="-2" pref="162" max="-2" attributes="0"/>
+                          <Component id="txtUsername" min="-2" pref="162" max="-2" attributes="0"/>
                           <Component id="chkTampilkanPassword" alignment="0" min="-2" max="-2" attributes="0"/>
                           <Component id="btnLogin" alignment="0" min="-2" pref="125" max="-2" attributes="0"/>
                       </Group>
@@ -63,18 +63,18 @@
               <EmptySpace min="-2" pref="25" max="-2" attributes="0"/>
               <Component id="judul" min="-2" pref="32" max="-2" attributes="0"/>
               <EmptySpace max="-2" attributes="0"/>
-              <Component id="jLabel1" min="-2" max="-2" attributes="0"/>
+              <Component id="pnlLogin" min="-2" max="-2" attributes="0"/>
               <EmptySpace type="separate" max="-2" attributes="0"/>
               <Component id="lblJudulLogin" min="-2" max="-2" attributes="0"/>
               <EmptySpace min="-2" pref="7" max="-2" attributes="0"/>
               <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="Username" alignment="3" min="-2" max="-2" attributes="0"/>
                   <Component id="txtUsername" alignment="3" min="-2" max="-2" attributes="0"/>
-                  <Component id="fieldUsername" alignment="3" min="-2" max="-2" attributes="0"/>
               </Group>
               <EmptySpace type="unrelated" max="-2" attributes="0"/>
               <Group type="103" groupAlignment="3" attributes="0">
+                  <Component id="Password" alignment="3" min="-2" max="-2" attributes="0"/>
                   <Component id="pwdPassword" alignment="3" min="-2" max="-2" attributes="0"/>
-                  <Component id="fieldPassword" alignment="3" min="-2" max="-2" attributes="0"/>
               </Group>
               <EmptySpace type="unrelated" max="-2" attributes="0"/>
               <Component id="chkTampilkanPassword" min="-2" max="-2" attributes="0"/>
@@ -94,7 +94,7 @@
         <Property name="text" type="java.lang.String" value="Reservasi Restoran"/>
       </Properties>
     </Component>
-    <Component class="javax.swing.JLabel" name="jLabel1">
+    <Component class="javax.swing.JLabel" name="pnlLogin">
       <Properties>
         <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
           <Font name="Segoe UI" size="14" style="0"/>
@@ -110,22 +110,22 @@
         <Property name="text" type="java.lang.String" value="Masuk"/>
       </Properties>
     </Component>
-    <Component class="javax.swing.JLabel" name="txtUsername">
+    <Component class="javax.swing.JLabel" name="Username">
       <Properties>
         <Property name="text" type="java.lang.String" value="Username"/>
       </Properties>
     </Component>
-    <Component class="javax.swing.JTextField" name="fieldUsername">
+    <Component class="javax.swing.JTextField" name="txtUsername">
       <Events>
-        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="fieldUsernameActionPerformed"/>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="txtUsernameActionPerformed"/>
       </Events>
     </Component>
-    <Component class="javax.swing.JLabel" name="pwdPassword">
+    <Component class="javax.swing.JLabel" name="Password">
       <Properties>
         <Property name="text" type="java.lang.String" value="Password"/>
       </Properties>
     </Component>
-    <Component class="javax.swing.JPasswordField" name="fieldPassword">
+    <Component class="javax.swing.JPasswordField" name="pwdPassword">
     </Component>
     <Component class="javax.swing.JCheckBox" name="chkTampilkanPassword">
       <Properties>
