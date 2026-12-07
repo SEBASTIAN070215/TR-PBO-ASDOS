@@ -319,22 +319,23 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
                 .addGroup(pnlReservasiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(pnlReservasiLayout.createSequentialGroup()
                         .addComponent(jLabel17)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                         .addComponent(jLabel18)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                         .addComponent(txtTanggal, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(7, 7, 7)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                         .addComponent(jLabel19)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addComponent(cmbSesi, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(12, 12, 12)
+                        .addGap(18, 18, 18)
                         .addComponent(jLabel20)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                         .addComponent(cmbMeja, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                        .addComponent(lblInfoMeja))
+                        .addComponent(lblInfoMeja)
+                        .addGap(0, 0, Short.MAX_VALUE))
                     .addGroup(pnlReservasiLayout.createSequentialGroup()
-                        .addGap(0, 0, Short.MAX_VALUE)
+                        .addGap(0, 36, Short.MAX_VALUE)
                         .addComponent(jLabel22)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addComponent(jScrollPane4, javax.swing.GroupLayout.PREFERRED_SIZE, 141, javax.swing.GroupLayout.PREFERRED_SIZE)
@@ -373,7 +374,7 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
                             .addComponent(lblTotal))
                         .addGap(18, 18, 18)
                         .addComponent(btnBuatReservasi, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addGap(291, 291, 291))
+                .addGap(371, 371, 371))
         );
 
         tabMember.addTab("Buat Reservasi", pnlReservasi);
@@ -508,7 +509,7 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
                         .addGroup(pnlPesananLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                             .addComponent(btnBayar, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addComponent(btnBatalkan, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE))))
-                .addContainerGap(372, Short.MAX_VALUE))
+                .addContainerGap(488, Short.MAX_VALUE))
         );
 
         tabMember.addTab("Pesanan Saya", pnlPesanan);
@@ -581,7 +582,7 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
                     .addComponent(lblJumlahTransaksi)
                     .addComponent(jLabel16)
                     .addComponent(tblTotalBelanja))
-                .addContainerGap(382, Short.MAX_VALUE))
+                .addContainerGap(498, Short.MAX_VALUE))
         );
 
         tabMember.addTab("Riwayat Transaksi", pnlRiwayat);
@@ -760,7 +761,7 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
                 .addGroup(pnlProfilLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(btnSimpanProfil, javax.swing.GroupLayout.PREFERRED_SIZE, 38, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(btnUbahPassword, javax.swing.GroupLayout.PREFERRED_SIZE, 38, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addContainerGap(405, Short.MAX_VALUE))
+                .addContainerGap(521, Short.MAX_VALUE))
         );
 
         tabMember.addTab("Profil", pnlProfil);
@@ -793,25 +794,9 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
         // TODO add your handling code here:
     }//GEN-LAST:event_btnRefreshActionPerformed
 
-    private void btnBuatReservasiActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnBuatReservasiActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_btnBuatReservasiActionPerformed
-
-    private void btnHapusPesananActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnHapusPesananActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_btnHapusPesananActionPerformed
-
     private void btnLogoutMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnLogoutMouseClicked
         // TODO add your handling code here:
     }//GEN-LAST:event_btnLogoutMouseClicked
-
-    private void btnBuatReservasiMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnBuatReservasiMouseClicked
-        // TODO add your handling code here:
-    }//GEN-LAST:event_btnBuatReservasiMouseClicked
-
-    private void btnHapusPesananMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnHapusPesananMouseClicked
-        // TODO add your handling code here:
-    }//GEN-LAST:event_btnHapusPesananMouseClicked
 
     private void btnBayarMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnBayarMouseClicked
         // TODO add your handling code here:
@@ -832,6 +817,22 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
     private void btnUbahPasswordMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnUbahPasswordMouseClicked
         // TODO add your handling code here:
     }//GEN-LAST:event_btnUbahPasswordMouseClicked
+
+    private void btnHapusPesananActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnHapusPesananActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnHapusPesananActionPerformed
+
+    private void btnHapusPesananMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnHapusPesananMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnHapusPesananMouseClicked
+
+    private void btnBuatReservasiActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnBuatReservasiActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnBuatReservasiActionPerformed
+
+    private void btnBuatReservasiMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnBuatReservasiMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnBuatReservasiMouseClicked
 
     /**
      * @param args the command line arguments

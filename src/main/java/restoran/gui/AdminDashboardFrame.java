@@ -52,7 +52,35 @@ public class AdminDashboardFrame extends javax.swing.JFrame {
         jScrollPane1 = new javax.swing.JScrollPane();
         tblMenu = new javax.swing.JTable();
         jPanel2 = new javax.swing.JPanel();
+        jLabel6 = new javax.swing.JLabel();
+        cmbAreaMeja = new javax.swing.JComboBox<>();
+        jLabel9 = new javax.swing.JLabel();
+        txtNomorMeja = new javax.swing.JLabel();
+        btnHapusMeja = new javax.swing.JButton();
+        jLabel11 = new javax.swing.JLabel();
+        btnTambahMeja = new javax.swing.JButton();
+        jLabel12 = new javax.swing.JLabel();
+        btnResetMeja = new javax.swing.JButton();
+        btnUbahMeja = new javax.swing.JButton();
+        jLabel13 = new javax.swing.JLabel();
+        txtNamaMenu1 = new javax.swing.JTextField();
+        txtKapasitasMeja = new javax.swing.JTextField();
+        txtBiayaMeja = new javax.swing.JTextField();
+        jScrollPane3 = new javax.swing.JScrollPane();
+        tblMeja = new javax.swing.JTable();
         jPanel3 = new javax.swing.JPanel();
+        jLabel10 = new javax.swing.JLabel();
+        cmbFilterStatus = new javax.swing.JComboBox<>();
+        jScrollPane2 = new javax.swing.JScrollPane();
+        tblReservasi = new javax.swing.JTable();
+        btnMuatUlang = new javax.swing.JButton();
+        btnSelesaikanReservasi = new javax.swing.JButton();
+        btnBatalkanReservasi = new javax.swing.JButton();
+        jScrollPane4 = new javax.swing.JScrollPane();
+        tblTransaksi = new javax.swing.JTable();
+        jLabel14 = new javax.swing.JLabel();
+        jLabel15 = new javax.swing.JLabel();
+        lblTotalPendapatan = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
@@ -69,6 +97,11 @@ public class AdminDashboardFrame extends javax.swing.JFrame {
         btnLogout.setBackground(new java.awt.Color(255, 153, 0));
         btnLogout.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnLogout.setText("Keluar");
+        btnLogout.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnLogoutMouseClicked(evt);
+            }
+        });
 
         jLayeredPane1.setLayer(jLabel2, javax.swing.JLayeredPane.DEFAULT_LAYER);
         jLayeredPane1.setLayer(lblNamaAdmin, javax.swing.JLayeredPane.DEFAULT_LAYER);
@@ -122,6 +155,11 @@ public class AdminDashboardFrame extends javax.swing.JFrame {
         btnHapusMenu.setBackground(new java.awt.Color(255, 51, 51));
         btnHapusMenu.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnHapusMenu.setText("Hapus");
+        btnHapusMenu.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnHapusMenuMouseClicked(evt);
+            }
+        });
         btnHapusMenu.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnHapusMenuActionPerformed(evt);
@@ -131,6 +169,11 @@ public class AdminDashboardFrame extends javax.swing.JFrame {
         btnTambahMenu.setBackground(new java.awt.Color(51, 204, 255));
         btnTambahMenu.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnTambahMenu.setText("Tambah");
+        btnTambahMenu.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnTambahMenuMouseClicked(evt);
+            }
+        });
         btnTambahMenu.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnTambahMenuActionPerformed(evt);
@@ -139,6 +182,11 @@ public class AdminDashboardFrame extends javax.swing.JFrame {
 
         btnResetMenu.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnResetMenu.setText("Reset");
+        btnResetMenu.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnResetMenuMouseClicked(evt);
+            }
+        });
         btnResetMenu.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnResetMenuActionPerformed(evt);
@@ -147,6 +195,11 @@ public class AdminDashboardFrame extends javax.swing.JFrame {
 
         btnUbahMenu.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnUbahMenu.setText("Ubah");
+        btnUbahMenu.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnUbahMenuMouseClicked(evt);
+            }
+        });
         btnUbahMenu.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnUbahMenuActionPerformed(evt);
@@ -199,12 +252,12 @@ public class AdminDashboardFrame extends javax.swing.JFrame {
                     .addGroup(pnlMenuLayout.createSequentialGroup()
                         .addComponent(jLabel8)
                         .addGap(64, 64, 64)
-                        .addComponent(txtCariMenu, javax.swing.GroupLayout.DEFAULT_SIZE, 138, Short.MAX_VALUE)
+                        .addComponent(txtCariMenu)
                         .addGap(34, 34, 34)
                         .addComponent(btnCariMenu)
                         .addGap(23, 23, 23))
                     .addGroup(pnlMenuLayout.createSequentialGroup()
-                        .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 0, Short.MAX_VALUE)
+                        .addComponent(jScrollPane1)
                         .addContainerGap())))
         );
         pnlMenuLayout.setVerticalGroup(
@@ -238,7 +291,7 @@ public class AdminDashboardFrame extends javax.swing.JFrame {
                     .addComponent(btnResetMenu, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlMenuLayout.createSequentialGroup()
-                .addContainerGap(13, Short.MAX_VALUE)
+                .addContainerGap(91, Short.MAX_VALUE)
                 .addGroup(pnlMenuLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addComponent(jLabel8)
                     .addGroup(pnlMenuLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
@@ -251,28 +304,279 @@ public class AdminDashboardFrame extends javax.swing.JFrame {
 
         tabAdmin.addTab("Menu", pnlMenu);
 
+        jLabel6.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        jLabel6.setText("Data Meja");
+
+        cmbAreaMeja.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "INDOOR", "OUTDOOR", "VIP", " " }));
+
+        jLabel9.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        jLabel9.setText("Daftar Meja");
+
+        txtNomorMeja.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        txtNomorMeja.setText("Nomor Meja");
+
+        btnHapusMeja.setBackground(new java.awt.Color(255, 51, 51));
+        btnHapusMeja.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        btnHapusMeja.setText("Hapus");
+        btnHapusMeja.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnHapusMejaMouseClicked(evt);
+            }
+        });
+        btnHapusMeja.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnHapusMejaActionPerformed(evt);
+            }
+        });
+
+        jLabel11.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        jLabel11.setText("Kapasitas (Orang)");
+
+        btnTambahMeja.setBackground(new java.awt.Color(51, 204, 255));
+        btnTambahMeja.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        btnTambahMeja.setText("Tambah");
+        btnTambahMeja.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnTambahMejaMouseClicked(evt);
+            }
+        });
+        btnTambahMeja.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnTambahMejaActionPerformed(evt);
+            }
+        });
+
+        jLabel12.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        jLabel12.setText("Biaya Tambahan (Rp)");
+
+        btnResetMeja.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        btnResetMeja.setText("Reset");
+        btnResetMeja.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnResetMejaMouseClicked(evt);
+            }
+        });
+        btnResetMeja.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnResetMejaActionPerformed(evt);
+            }
+        });
+
+        btnUbahMeja.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        btnUbahMeja.setText("Ubah");
+        btnUbahMeja.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnUbahMejaMouseClicked(evt);
+            }
+        });
+        btnUbahMeja.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnUbahMejaActionPerformed(evt);
+            }
+        });
+
+        jLabel13.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        jLabel13.setText("Area");
+
+        tblMeja.setModel(new javax.swing.table.DefaultTableModel(
+            new Object [][] {
+
+            },
+            new String [] {
+                "ID", "No. Meja", "Kapasitas", "Area", "Biaya Tambahan"
+            }
+        ));
+        jScrollPane3.setViewportView(tblMeja);
+
         javax.swing.GroupLayout jPanel2Layout = new javax.swing.GroupLayout(jPanel2);
         jPanel2.setLayout(jPanel2Layout);
         jPanel2Layout.setHorizontalGroup(
             jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 708, Short.MAX_VALUE)
+            .addGroup(jPanel2Layout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(btnTambahMeja, javax.swing.GroupLayout.PREFERRED_SIZE, 116, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnHapusMeja, javax.swing.GroupLayout.PREFERRED_SIZE, 116, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addGroup(jPanel2Layout.createSequentialGroup()
+                        .addComponent(btnUbahMeja, javax.swing.GroupLayout.PREFERRED_SIZE, 116, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addComponent(btnResetMeja, javax.swing.GroupLayout.PREFERRED_SIZE, 116, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
+                        .addComponent(cmbAreaMeja, javax.swing.GroupLayout.Alignment.LEADING, 0, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addComponent(txtNomorMeja, javax.swing.GroupLayout.Alignment.LEADING)
+                        .addComponent(jLabel11, javax.swing.GroupLayout.Alignment.LEADING)
+                        .addComponent(jLabel13, javax.swing.GroupLayout.Alignment.LEADING)
+                        .addComponent(jLabel6, javax.swing.GroupLayout.Alignment.LEADING)
+                        .addComponent(jLabel12, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addComponent(txtNamaMenu1, javax.swing.GroupLayout.Alignment.LEADING)
+                        .addComponent(txtKapasitasMeja, javax.swing.GroupLayout.Alignment.LEADING)
+                        .addComponent(txtBiayaMeja, javax.swing.GroupLayout.Alignment.LEADING)))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(jPanel2Layout.createSequentialGroup()
+                        .addComponent(jLabel9)
+                        .addGap(0, 0, Short.MAX_VALUE))
+                    .addComponent(jScrollPane3, javax.swing.GroupLayout.DEFAULT_SIZE, 564, Short.MAX_VALUE))
+                .addContainerGap())
         );
         jPanel2Layout.setVerticalGroup(
             jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 459, Short.MAX_VALUE)
+            .addGroup(jPanel2Layout.createSequentialGroup()
+                .addGap(17, 17, 17)
+                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addGroup(jPanel2Layout.createSequentialGroup()
+                        .addComponent(jLabel6)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(txtNomorMeja)
+                        .addGap(6, 6, 6)
+                        .addComponent(txtNamaMenu1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(jLabel11)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addComponent(txtKapasitasMeja, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(jLabel13)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(cmbAreaMeja, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addComponent(jLabel12)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(txtBiayaMeja, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(18, 18, 18)
+                        .addComponent(btnTambahMeja, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(18, 18, 18)
+                        .addComponent(btnHapusMeja, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(btnUbahMeja, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(btnResetMeja, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                    .addGroup(jPanel2Layout.createSequentialGroup()
+                        .addComponent(jLabel9)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(jScrollPane3, javax.swing.GroupLayout.PREFERRED_SIZE, 388, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addContainerGap(93, Short.MAX_VALUE))
         );
 
         tabAdmin.addTab("Meja", jPanel2);
+
+        jLabel10.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        jLabel10.setText("Data Reservasi");
+
+        cmbFilterStatus.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Semua Status", "Aktif", "Selesai", "Batal", " " }));
+
+        tblReservasi.setModel(new javax.swing.table.DefaultTableModel(
+            new Object [][] {
+
+            },
+            new String [] {
+                "ID", "Member", "Tanggal", "Sesi", "Meja", "Status", "Total"
+            }
+        ));
+        jScrollPane2.setViewportView(tblReservasi);
+
+        btnMuatUlang.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        btnMuatUlang.setText("Muat Ulang");
+        btnMuatUlang.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnMuatUlangMouseClicked(evt);
+            }
+        });
+        btnMuatUlang.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnMuatUlangActionPerformed(evt);
+            }
+        });
+
+        btnSelesaikanReservasi.setBackground(new java.awt.Color(102, 255, 102));
+        btnSelesaikanReservasi.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        btnSelesaikanReservasi.setText("Tandai Selesai");
+        btnSelesaikanReservasi.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnSelesaikanReservasiMouseClicked(evt);
+            }
+        });
+        btnSelesaikanReservasi.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnSelesaikanReservasiActionPerformed(evt);
+            }
+        });
+
+        btnBatalkanReservasi.setBackground(new java.awt.Color(255, 51, 51));
+        btnBatalkanReservasi.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        btnBatalkanReservasi.setText("Batalkan");
+        btnBatalkanReservasi.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnBatalkanReservasiMouseClicked(evt);
+            }
+        });
+
+        tblTransaksi.setModel(new javax.swing.table.DefaultTableModel(
+            new Object [][] {
+
+            },
+            new String [] {
+                "ID", "ID Reservasi", "Tanggal Bayar", "Status", "Total"
+            }
+        ));
+        jScrollPane4.setViewportView(tblTransaksi);
+
+        jLabel14.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        jLabel14.setText("Data Reservasi");
+
+        jLabel15.setText("Total Pendapatan (LUNAS) : ");
+
+        lblTotalPendapatan.setText("-");
 
         javax.swing.GroupLayout jPanel3Layout = new javax.swing.GroupLayout(jPanel3);
         jPanel3.setLayout(jPanel3Layout);
         jPanel3Layout.setHorizontalGroup(
             jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 708, Short.MAX_VALUE)
+            .addGroup(jPanel3Layout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(jPanel3Layout.createSequentialGroup()
+                        .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(jScrollPane2, javax.swing.GroupLayout.PREFERRED_SIZE, 804, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addGroup(jPanel3Layout.createSequentialGroup()
+                                .addComponent(jLabel10)
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                                .addComponent(cmbFilterStatus, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addGap(18, 18, 18)
+                                .addComponent(btnMuatUlang)
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                                .addComponent(btnSelesaikanReservasi)
+                                .addGap(18, 18, 18)
+                                .addComponent(btnBatalkanReservasi))
+                            .addComponent(jScrollPane4, javax.swing.GroupLayout.PREFERRED_SIZE, 804, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addContainerGap(16, Short.MAX_VALUE))
+                    .addGroup(jPanel3Layout.createSequentialGroup()
+                        .addComponent(jLabel14)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addComponent(jLabel15)
+                        .addGap(18, 18, 18)
+                        .addComponent(lblTotalPendapatan, javax.swing.GroupLayout.PREFERRED_SIZE, 43, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(136, 136, 136))))
         );
         jPanel3Layout.setVerticalGroup(
             jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 459, Short.MAX_VALUE)
+            .addGroup(jPanel3Layout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel10)
+                    .addComponent(cmbFilterStatus, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnMuatUlang)
+                    .addComponent(btnSelesaikanReservasi)
+                    .addComponent(btnBatalkanReservasi))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addComponent(jScrollPane2, javax.swing.GroupLayout.PREFERRED_SIZE, 193, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(37, 37, 37)
+                .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel14)
+                    .addComponent(jLabel15)
+                    .addComponent(lblTotalPendapatan))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addComponent(jScrollPane4, javax.swing.GroupLayout.PREFERRED_SIZE, 219, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
         tabAdmin.addTab("Reservasi & Transaksi", jPanel3);
@@ -317,6 +621,78 @@ public class AdminDashboardFrame extends javax.swing.JFrame {
         // TODO add your handling code here:
     }//GEN-LAST:event_btnUbahMenuActionPerformed
 
+    private void btnTambahMenuMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnTambahMenuMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnTambahMenuMouseClicked
+
+    private void btnHapusMenuMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnHapusMenuMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnHapusMenuMouseClicked
+
+    private void btnUbahMenuMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnUbahMenuMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnUbahMenuMouseClicked
+
+    private void btnResetMenuMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnResetMenuMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnResetMenuMouseClicked
+
+    private void btnHapusMejaMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnHapusMejaMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnHapusMejaMouseClicked
+
+    private void btnHapusMejaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnHapusMejaActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnHapusMejaActionPerformed
+
+    private void btnTambahMejaMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnTambahMejaMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnTambahMejaMouseClicked
+
+    private void btnTambahMejaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnTambahMejaActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnTambahMejaActionPerformed
+
+    private void btnResetMejaMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnResetMejaMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnResetMejaMouseClicked
+
+    private void btnResetMejaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnResetMejaActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnResetMejaActionPerformed
+
+    private void btnUbahMejaMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnUbahMejaMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnUbahMejaMouseClicked
+
+    private void btnUbahMejaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnUbahMejaActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnUbahMejaActionPerformed
+
+    private void btnMuatUlangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnMuatUlangActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnMuatUlangActionPerformed
+
+    private void btnSelesaikanReservasiActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnSelesaikanReservasiActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnSelesaikanReservasiActionPerformed
+
+    private void btnMuatUlangMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnMuatUlangMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnMuatUlangMouseClicked
+
+    private void btnSelesaikanReservasiMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnSelesaikanReservasiMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnSelesaikanReservasiMouseClicked
+
+    private void btnBatalkanReservasiMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnBatalkanReservasiMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnBatalkanReservasiMouseClicked
+
+    private void btnLogoutMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnLogoutMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnLogoutMouseClicked
+
     /**
      * @param args the command line arguments
      */
@@ -353,32 +729,60 @@ public class AdminDashboardFrame extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton btnBatalkanReservasi;
     private javax.swing.JButton btnCariMenu;
+    private javax.swing.JButton btnHapusMeja;
     private javax.swing.JButton btnHapusMenu;
     private javax.swing.JButton btnLogout;
+    private javax.swing.JButton btnMuatUlang;
+    private javax.swing.JButton btnResetMeja;
     private javax.swing.JButton btnResetMenu;
+    private javax.swing.JButton btnSelesaikanReservasi;
+    private javax.swing.JButton btnTambahMeja;
     private javax.swing.JButton btnTambahMenu;
+    private javax.swing.JButton btnUbahMeja;
     private javax.swing.JButton btnUbahMenu;
+    private javax.swing.JComboBox<String> cmbAreaMeja;
+    private javax.swing.JComboBox<String> cmbFilterStatus;
     private javax.swing.JComboBox<String> cmbJenisMenu;
     private javax.swing.JLabel jLabel1;
+    private javax.swing.JLabel jLabel10;
+    private javax.swing.JLabel jLabel11;
+    private javax.swing.JLabel jLabel12;
+    private javax.swing.JLabel jLabel13;
+    private javax.swing.JLabel jLabel14;
+    private javax.swing.JLabel jLabel15;
     private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel3;
     private javax.swing.JLabel jLabel4;
     private javax.swing.JLabel jLabel5;
+    private javax.swing.JLabel jLabel6;
     private javax.swing.JLabel jLabel7;
     private javax.swing.JLabel jLabel8;
+    private javax.swing.JLabel jLabel9;
     private javax.swing.JLayeredPane jLayeredPane1;
     private javax.swing.JPanel jPanel2;
     private javax.swing.JPanel jPanel3;
     private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JScrollPane jScrollPane2;
+    private javax.swing.JScrollPane jScrollPane3;
+    private javax.swing.JScrollPane jScrollPane4;
     private javax.swing.JLabel lblJudul;
     private javax.swing.JLabel lblNamaAdmin;
+    private javax.swing.JLabel lblTotalPendapatan;
     private javax.swing.JPanel pnlMenu;
     private javax.swing.JTabbedPane tabAdmin;
+    private javax.swing.JTable tblMeja;
     private javax.swing.JTable tblMenu;
+    private javax.swing.JTable tblReservasi;
+    private javax.swing.JTable tblTransaksi;
+    private javax.swing.JTextField txtBiayaMeja;
     private javax.swing.JTextField txtCariMenu;
     private javax.swing.JTextField txtHargaMenu;
+    private javax.swing.JTextField txtKapasitasMeja;
     private javax.swing.JTextField txtNamaMenu;
+    private javax.swing.JTextField txtNamaMenu1;
+    private javax.swing.JLabel txtNomorMeja;
     private javax.swing.JTextField txtStokMenu;
     // End of variables declaration//GEN-END:variables
 }
