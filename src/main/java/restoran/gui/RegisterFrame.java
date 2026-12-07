@@ -109,6 +109,11 @@ public class RegisterFrame extends javax.swing.JFrame {
         btnDaftar.setBackground(new java.awt.Color(255, 102, 0));
         btnDaftar.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnDaftar.setText("Daftar");
+        btnDaftar.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnDaftarMouseClicked(evt);
+            }
+        });
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
@@ -193,6 +198,10 @@ public class RegisterFrame extends javax.swing.JFrame {
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
+
+    private void btnDaftarMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnDaftarMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnDaftarMouseClicked
 
     /**
      * @param args the command line arguments

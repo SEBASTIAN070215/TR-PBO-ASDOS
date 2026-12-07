@@ -125,6 +125,11 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
         btnLogout.setBackground(new java.awt.Color(255, 153, 0));
         btnLogout.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnLogout.setText("Keluar");
+        btnLogout.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnLogoutMouseClicked(evt);
+            }
+        });
 
         jLayeredPane1.setLayer(lblJudul, javax.swing.JLayeredPane.DEFAULT_LAYER);
         jLayeredPane1.setLayer(lblNamaMember, javax.swing.JLayeredPane.DEFAULT_LAYER);
@@ -196,6 +201,11 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
         btnBuatReservasi.setBackground(new java.awt.Color(255, 204, 0));
         btnBuatReservasi.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnBuatReservasi.setText("Buat Reservasi");
+        btnBuatReservasi.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnBuatReservasiMouseClicked(evt);
+            }
+        });
         btnBuatReservasi.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnBuatReservasiActionPerformed(evt);
@@ -239,6 +249,11 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
         btnHapusPesanan.setBackground(new java.awt.Color(255, 51, 51));
         btnHapusPesanan.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnHapusPesanan.setText("Hapus Item");
+        btnHapusPesanan.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnHapusPesananMouseClicked(evt);
+            }
+        });
         btnHapusPesanan.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnHapusPesananActionPerformed(evt);
@@ -412,10 +427,20 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
         btnBayar.setBackground(new java.awt.Color(153, 255, 153));
         btnBayar.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnBayar.setText("Bayar");
+        btnBayar.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnBayarMouseClicked(evt);
+            }
+        });
 
         btnBatalkan.setBackground(new java.awt.Color(255, 102, 102));
         btnBatalkan.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnBatalkan.setText("Batal");
+        btnBatalkan.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnBatalkanMouseClicked(evt);
+            }
+        });
 
         javax.swing.GroupLayout pnlPesananLayout = new javax.swing.GroupLayout(pnlPesanan);
         pnlPesanan.setLayout(pnlPesananLayout);
@@ -504,6 +529,11 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
         btnLihatStruk.setBackground(new java.awt.Color(255, 153, 51));
         btnLihatStruk.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnLihatStruk.setText("Lihat Struk");
+        btnLihatStruk.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnLihatStrukMouseClicked(evt);
+            }
+        });
 
         jLabel15.setText("Jumlah Transaksi:");
 
@@ -577,6 +607,11 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
         btnSimpanProfil.setBackground(new java.awt.Color(51, 204, 255));
         btnSimpanProfil.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnSimpanProfil.setText("Simpan");
+        btnSimpanProfil.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnSimpanProfilMouseClicked(evt);
+            }
+        });
 
         jLabel1.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
         jLabel1.setText("Keanggotaan");
@@ -603,6 +638,11 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
         btnUbahPassword.setBackground(new java.awt.Color(255, 102, 51));
         btnUbahPassword.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnUbahPassword.setText("Ubah Password");
+        btnUbahPassword.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnUbahPasswordMouseClicked(evt);
+            }
+        });
 
         javax.swing.GroupLayout pnlProfilLayout = new javax.swing.GroupLayout(pnlProfil);
         pnlProfil.setLayout(pnlProfilLayout);
@@ -760,6 +800,38 @@ public class MemberDashboardFrame extends javax.swing.JFrame {
     private void btnHapusPesananActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnHapusPesananActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_btnHapusPesananActionPerformed
+
+    private void btnLogoutMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnLogoutMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnLogoutMouseClicked
+
+    private void btnBuatReservasiMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnBuatReservasiMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnBuatReservasiMouseClicked
+
+    private void btnHapusPesananMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnHapusPesananMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnHapusPesananMouseClicked
+
+    private void btnBayarMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnBayarMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnBayarMouseClicked
+
+    private void btnBatalkanMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnBatalkanMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnBatalkanMouseClicked
+
+    private void btnLihatStrukMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnLihatStrukMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnLihatStrukMouseClicked
+
+    private void btnSimpanProfilMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnSimpanProfilMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnSimpanProfilMouseClicked
+
+    private void btnUbahPasswordMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnUbahPasswordMouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnUbahPasswordMouseClicked
 
     /**
      * @param args the command line arguments
