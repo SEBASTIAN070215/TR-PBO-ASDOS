@@ -15,4 +15,10 @@ public class PasswordUtil {
             throw new RuntimeException(e);
         }
     }
+    public static boolean verify(String plainPassword, String hashedPassword) {
+        if (plainPassword == null || hashedPassword == null) {
+            return false;
+        }
+        return hash(plainPassword).equalsIgnoreCase(hashedPassword);
+    }
 }

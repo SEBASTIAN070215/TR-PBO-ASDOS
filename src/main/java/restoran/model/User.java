@@ -30,4 +30,12 @@ public abstract class User {
     public void setEmail(String email) { this.email = email; }
     public String getNoHp() { return noHp; }
     public void setNoHp(String noHp) { this.noHp = noHp; }
+    
+    public String getPasswordHash() {
+        return password;
+    }
+
+    public void setPasswordHash(String passwordHash) {
+        this.password = passwordHash;
+    }
 }
